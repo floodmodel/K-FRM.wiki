@@ -1,6 +1,3 @@
-Hellow
-
-
 
 #  K-CDMS는 K-FRM에 대한 기본적인 홈페이지 기능
 * [K-CDMS](https://docs.google.com/presentation/d/1QagurNkTR0BK-65ZxhXf2Ho3txE8wk4RCIMnMlz0tJc/edit#slide=id.gd3a19bc8d6_0_103)에 대한 설명 (행안부 R&D, 국토부 R&D 설명)
