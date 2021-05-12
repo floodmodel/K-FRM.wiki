@@ -26,8 +26,8 @@
 
 <table border="1">
   <tr>
-    <td align="center">**분석절차**</td>
-    <td align="center">**주요내용**</td>
+    <td align="center"><B>분석절차</B></td>
+    <td align="center"><B>주요내용</B></td>
   </tr>
   <tr>
     <td>1) 과거 피해자료 수집, 정리</td>
