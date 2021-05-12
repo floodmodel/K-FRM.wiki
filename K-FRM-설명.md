@@ -12,3 +12,5 @@
 * 홍수범람 지역 판단시 면적비율 고려 방식으로 정밀화
 * 국토조사유 최신 년도 추가 구축
 * 주요 인자에 대한 RASTER DATA 구축(전국 500m급) → 연구단 Test-bed 지역 (내성천) 현장 적용 예정
+
+![](https://github.com/floodmodel/KCDMS/blob/main/Picture1.png)
