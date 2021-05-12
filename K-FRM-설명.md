@@ -16,3 +16,20 @@
 > * 주요 인자에 대한 RASTER DATA 구축(전국 500m급) → 연구단 Test-bed 지역 (내성천) 현장 적용 예정
 
 ![](https://github.com/floodmodel/KCDMS/blob/main/Picture1.png)
+
+## ![](https://github.com/floodmodel/KCDMS/blob/main/ICON1.png) 정량적 홍수위험 평가
+
+>   ### ![](https://github.com/floodmodel/KCDMS/blob/main/ICON.png) 공공시설물 피해계수 결정
+> * 17~’19 피해내역 DB (재해연보, 침수흔적도)를 추가 분석하여 피해계수 결정
+>   → 비율계수 1.0311( 60건 기준)
+> * 결정한 공공시설물 피해계수는 K-FRM 분석 툴(S/W)에 반영 예정
+
+
+
+
+
+>   ### ![](https://github.com/floodmodel/KCDMS/blob/main/ICON.png) 방법론 고도화 및 확장
+> * ’19 기준연도 분석 지원을 위한 피해목적물별 원단위 구축 (‘19 인벤토리 DB와 연계하여 분석 지원)
+> * 지하침수를 고려한 건물 손상함수 제시
+> * EAD(Expected Annual Damage) 기반 정량적 홍수위험 매핑 기술 → 절차 확립 후 내성천유역 적용 예정
+
