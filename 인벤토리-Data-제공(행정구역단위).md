@@ -1,2 +1,1 @@
-![](https://github.com/floodmodel/KCDMS/blob/main/image1.png)
-
+https://github.com/floodmodel/KCDMS/blob/main/image1.png
