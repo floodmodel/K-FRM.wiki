@@ -1,4 +1,4 @@
-## ![](https://github.com/floodmodel/KCDMS/blob/main/ICON1.png) 정성적 홍수위험 평가 방법 개발 &#45; 
+## ![](https://github.com/floodmodel/KCDMS/blob/main/ICON1.png) 정성적 홍수위험 평가 방법 개발
 
    ### ![](https://github.com/floodmodel/KCDMS/blob/main/ICON.png) 홍수피해위험지수 항목별 신규 세부지표 검토 및 적용
  * Hazard, Vulnerability, Capacity 항목 중에서 보완이 필요한 항목에 대한 신규 세부지표 탐색 
