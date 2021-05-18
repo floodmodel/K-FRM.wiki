@@ -1,1 +1,1 @@
-Welcome to the KCDMS wiki!
+Welcome to the K-CDMS wiki!
