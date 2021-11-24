@@ -105,11 +105,11 @@ G2D 모형은 한국건설기술연구원에서 지속적으로 개발되고 있
 ## 다운로드
 ### Professional version
 - QGIS K-FRM Tool Professional version <br/>
-  https://github.com/floodmodel/K-FRM/tree/main/k-frm_pro에서 다운로드
+  https://github.com/floodmodel/K-FRM/tree/main/k-frm_pro 에서 다운로드
 
 ### General version
 - QGIS K-FRM Tool General version <br/>
-  https://github.com/floodmodel/K-FRM/tree/main/k-frm_general에서 다운로드
+  https://github.com/floodmodel/K-FRM/tree/main/k-frm_general 에서 다운로드
 
 ### K-FRM Tool
 - QGIS K-FRM Tool Integrated version <br/>
