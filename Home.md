@@ -5,10 +5,8 @@ K-FRM에 대한 자세한 사항은 다음 사이트를 참조하기 바랍니�
 
 
 ## 다운로드
-### Integrated version
-- QGIS K-FRM Tool Integrated version <br/>
+* QGIS plug-in : K-FRM Integrated version <br/>
   https://github.com/floodmodel/K-FRM/tree/main/k-frm 에서 다운로드
 
-### Build Inventory Tool 
-- QGIS-Build Inventory Tool <br/>
+* QGIS plug-in : Inventory Tool <br/>
   https://github.com/floodmodel/K-FRM/tree/main/build_inventory 에서 다운로드
