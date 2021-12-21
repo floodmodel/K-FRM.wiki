@@ -34,6 +34,9 @@
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/Risk_figure1.PNG)
 
 
+## K-FRM 매개변수(Parameter)
+* K-FRM에서 피해액 계산을 위해 사용되는 [**손상함수 및 부가적인 정보**](https://github.com/floodmodel/K-CDMS/tree/main/Damage%20function)들에 대한 자료(.CSV)를 제공하고 있다.
+
 ## 다운로드
 * QGIS plug-in : K-FRM Integrated version <br/>
   https://github.com/floodmodel/K-FRM/tree/main/k-frm 에서 다운로드
