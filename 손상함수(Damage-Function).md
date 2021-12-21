@@ -31,5 +31,17 @@
 * 평가체계
   - 분석단위 : 집계구(surface)단위 -> 집계구 내 거주하는 인구수 정보 활용
   - 침수구역에 편입된 노출위험인구를 대상으로 분석
-     . 노출위험인구
+  - 노출위험인구(PAR, Population At Risk) : 지리적으로 침수구역 내 노출된 인구
+  - 인구계층 구분 : 일반계층(5-64세), 취약계층(0-4세, 65세 이상)
+  - 침수심 구간(0-1m, 1m 이상)과 인구계층을 고려한 "인명/이재민피해 발생확률" 결정
+* 인구 인벤토리 DB 구조
+  - 활용자료 : 인구총조사(인구센서스)
+  - 인명피해, 이재민 피해 분석에 동일하게 활용
+![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure6.PNG)
+
+* 평가절차
+
+![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure6_1.PNG)
+
+
 
