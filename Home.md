@@ -8,6 +8,13 @@
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure1.PNG)
 
 
+## 홍수위험(홍수피해) 정량화 방법
+* K-FRM은 침수구역내에 포함된 사유자산과 공공자산에 대해 개발된 홍수피해추정기법을 이용하여 홍수위험을 금전적(계량적) 형태로 표현한다.
+* 국내에서 수집된 홍수피해자료 및 손해보험 자료 등을 이용하여 피해목적물별 손상함수를 개발하고, 아래와 같이 개념으로 정량적 손실규모를 계산한다.
+
+
+ 
+
 ## 다운로드
 * QGIS plug-in : K-FRM Integrated version <br/>
   https://github.com/floodmodel/K-FRM/tree/main/k-frm 에서 다운로드
