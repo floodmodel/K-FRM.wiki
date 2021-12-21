@@ -5,7 +5,7 @@
 * K-FRM은 QGIS3.10 plug-in 으로 구동되는 PC용 stand-alone 프로그램이다. <br/>
 * K-FRM은 중앙관리하에 운영([**K-CDMS**](https://github.com/floodmodel/K-CDMS/wiki))되는 데이터를 이용하여 국내에서 정량적 홍수위험도 평가를 가능하게 한다.<br/>
 * K-FRM에 사용되는  Inventory DB에 대한 정보 및 Data는 [**K-CDMS 사이트**](https://github.com/floodmodel/K-CDMS/wiki) 에서 제공 중 이다. <br/>
-!{https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure1.PNG}
+![]{https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure1.PNG}
 
 
 ## 다운로드
