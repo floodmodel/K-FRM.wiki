@@ -27,7 +27,16 @@
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure7.PNG)
 
 
+## Risk Anslysis Methods
+* World Bank(2015)의 "Carabbean handbook on Risk Management" 에서는 위험도 평가 방법을 정량적 접근법(Quantitative approaches)과 정성적 접근법(Qualitative approaches)으로 구분하여 제시하고 있다.
+* K-FRM은 정량적 위험도 평가(Quantitative Risk Assessment)를 구현하기 위한 툴이다.
+* K-CDMS는 K-FRM을 구동하기 위해 필요한 데이터와 부가 정보를 제공하기 위해 구축되었다.
+
+
+
 ## 다운로드
 * QGIS plug-in : K-FRM Integrated version <br/>
   https://github.com/floodmodel/K-FRM/tree/main/k-frm 에서 다운로드
+
+
 
