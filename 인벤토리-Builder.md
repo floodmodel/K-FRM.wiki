@@ -3,7 +3,7 @@
 * 기능 : 건물 / 차량 / 농업 / 인구 인벤토리 DB 구축
 * QGIS3.10 plug-in 형태로 개발되었다.
 * 개발된 툴킷을 이용하여 전국 2018년, 2019년 기준 인벤토리 DB를 구축하여 제공 중이다.
-> 건물 인벤토리
+> ###건물 인벤토리###
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/Inventory_builder1.PNG)
  
 
