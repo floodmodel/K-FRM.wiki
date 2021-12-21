@@ -27,4 +27,9 @@
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure5_1.PNG) 
 
 
+## 인명/이재민피해 손상함수
+* 평가체계
+  - 분석단위 : 집계구(surface)단위 -> 집계구 내 거주하는 인구수 정보 활용
+  - 침수구역에 편입된 노출위험인구를 대상으로 분석
+     . 노출위험인구
 
