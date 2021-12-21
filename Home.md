@@ -3,7 +3,7 @@
 * K-FRM에 사용중인 손상함수(Damage Function)는 "풍수해 직간접 피해를 고려한 피해산정 및 예측 기술(행안부,'15-'19)을 통해 개발되었습니다.  
 * K-FRM에 대한 자세한 사항은 페이지를 참조하기 바랍니다. <br/>
     http://210.92.123.148:8070/kcdms/sub_3_1.html  
-* K-FRM에 사용되는  Inventory DB에 대한 정보 및 Data는 [**K-CDMS 사이트**](http://210.92.123.148:8070/kcdms/index.html) 에서 제공 중 입니다. <br/>
+* K-FRM에 사용되는  Inventory DB에 대한 정보 및 Data는 [**K-CDMS 사이트**](https://github.com/floodmodel/K-CDMS/wiki) 에서 제공 중 입니다. <br/>
 
 
 ## 다운로드
