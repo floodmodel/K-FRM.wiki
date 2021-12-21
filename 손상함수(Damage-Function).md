@@ -15,3 +15,16 @@
   - 중첩분석을 통해 생성되는 특정 침수심 구간 구역의 면적과 해당 집계구 면적간의 비율
   - 집계구별 차량 가치를 중첩분석 후 생성되는 구역에 대한 자산가치로 배분하기 위해 사용되는 개념
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure4.PNG)
+
+
+## 농작물피해 손상함수
+* 농작물 피해항목의 정의
+  - 생산비 피해 : 경작시작부터 피해발생까지 투입된 "생산비의 매몰(회수불가)로 인한 피해"
+  - 손수익 피해 : 피해발생에 따른 "기대순수익 하락에 따른 피해"
+  - 순수익 = 조수입(총수입) - 생산비
+![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure5.PNG)
+* 농작물 피해액 산정식(일정 침수구역내, 특정 작물)
+![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure5_1.PNG) 
+
+
+
