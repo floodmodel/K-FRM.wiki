@@ -14,7 +14,19 @@
 * 기존 다차원법(2004)의 문제점을 개선하고, 보다 정밀도 높은 홍수위험도 정량화 방법을 제공하기 위해 개발되었다.
 * 국내에서 수집된 홍수피해자료 및 손해보험 자료 등을 이용하여 피해목적물별 손상함수를 개발하고, 아래와 같이 개념으로 정량적 손실규모를 계산한다.
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure2.PNG)
+
+
+## K-FRM 매개변수(Parameter)
+* K-FRM에서 피해액 계산을 위해 사용되는 [**손상함수 및 부가적인 정보**](https://github.com/floodmodel/K-CDMS/tree/main/Damage%20function)들에 대한 자료(.CSV)를 제공하고 있다.
  
+
+## Risk Analysis Methods
+* World Bank(2015)의 "Carabbean handbook on Risk Management" 에서는 위험도 평가 방법을 정량적 접근법(Quantitative approaches)과 정성적 접근법(Qualitative approaches)으로 구분하여 제시하고 있다.
+* K-FRM은 정량적 위험도 평가(Quantitative Risk Assessment)를 구현하기 위한 툴이다.
+* K-CDMS는 K-FRM을 구동하기 위해 필요한 인벤토리 데이터와 부가적인 정보(손상함수, 원단위 등)를 제공하기 위해 구축되었다.
+![](https://github.com/floodmodel/K-FRM/blob/main/image/Risk_figure1.PNG)
+
+
 
 ## [참고]기존 홍수위험정량화방법
 * 원단위법 (1993)
@@ -27,15 +39,6 @@
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure7.PNG)
 
 
-## Risk Analysis Methods
-* World Bank(2015)의 "Carabbean handbook on Risk Management" 에서는 위험도 평가 방법을 정량적 접근법(Quantitative approaches)과 정성적 접근법(Qualitative approaches)으로 구분하여 제시하고 있다.
-* K-FRM은 정량적 위험도 평가(Quantitative Risk Assessment)를 구현하기 위한 툴이다.
-* K-CDMS는 K-FRM을 구동하기 위해 필요한 인벤토리 데이터와 부가적인 정보(손상함수, 원단위 등)를 제공하기 위해 구축되었다.
-![](https://github.com/floodmodel/K-FRM/blob/main/image/Risk_figure1.PNG)
-
-
-## K-FRM 매개변수(Parameter)
-* K-FRM에서 피해액 계산을 위해 사용되는 [**손상함수 및 부가적인 정보**](https://github.com/floodmodel/K-CDMS/tree/main/Damage%20function)들에 대한 자료(.CSV)를 제공하고 있다.
 
 ## 다운로드
 * QGIS plug-in : K-FRM Integrated version <br/>
