@@ -40,9 +40,5 @@
 
 
 
-## 다운로드
-* QGIS plug-in : K-FRM Integrated version <br/>
-  https://github.com/floodmodel/K-FRM/tree/main/k-frm 에서 다운로드
-
 
 
