@@ -1,6 +1,12 @@
 ## K-FRM 소개
 * K-FRM (Korean-Flood Risk assessment Model)은 "능동형 하천정보 운영을 통한 다차원 하천관리체계 구축 및 활용기술 개발(국토부, '16-'22)을 통해 개발중이다.
 * K-FRM에 사용중인 손상함수(Damage Function)는 "풍수해 직간접 피해를 고려한 피해산정 및 예측 기술(행안부,'15-'19)을 통해 개발되었습니다.
+* K-FRM은 정량적 위험도 평가(Quantitative Risk Assessment)를 구현하기 위한 툴이다.(초록색)
+   - World Bank(2015)의 "Carabbean handbook on Risk Management" 에서는 위험도 평가 방법을 정량적 접근법(Quantitative approaches)과 정성적 접근법(Qualitative approaches)으로 구분하여 제시하고 있다.
+    ![](https://github.com/floodmodel/K-FRM/blob/main/image/Risk_figure1_1.PNG)
+
+
+
 * K-FRM은 국내에서 정량적 홍수위험도 평가를 위해 행안부('15-'19)과제에서 개발된 "사유자산(건물,차량,인구,농업) 홍수피해추정기법"과 함께 공공자산 홍수피해추정기법을 활용한 분석 툴이다.
 * K-FRM은 QGIS3.10 plug-in 으로 구동되는 PC용 stand-alone 프로그램이다.
 * HAZUS-MH(미국), RiskScape(뉴질랜드) 모델 등을 참고하여 개발되었다.  
@@ -18,14 +24,6 @@
 
 ## K-FRM 매개변수(Parameter)
 * K-FRM에서 피해액 계산을 위해 사용되는 [**손상함수 및 부가적인 정보**](https://github.com/floodmodel/K-CDMS/tree/main/Damage%20function)들에 대한 자료(.CSV)를 제공하고 있다.
- 
-
-## Risk Analysis Methods
-* World Bank(2015)의 "Carabbean handbook on Risk Management" 에서는 위험도 평가 방법을 정량적 접근법(Quantitative approaches)과 정성적 접근법(Qualitative approaches)으로 구분하여 제시하고 있다.
-* K-FRM은 정량적 위험도 평가(Quantitative Risk Assessment)를 구현하기 위한 툴이다.(초록색)
-* K-CDMS는 K-FRM을 구동하기 위해 필요한 인벤토리 데이터와 부가적인 정보(손상함수, 원단위 등)를 제공하기 위해 구축되었다.
-![](https://github.com/floodmodel/K-FRM/blob/main/image/Risk_figure1_1.PNG)
-
 
 
 ## [참고]기존 홍수위험정량화방법
