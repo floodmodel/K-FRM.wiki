@@ -37,6 +37,10 @@
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure7.PNG)
 
 
+## 감사의 글  
+  * 본 사이트는 국토교통부/국토교통과학기술진흥원의 지원으로 구축되었습니다(과제번호 21AWMP-B121100-06).
+
+
 
 
 
