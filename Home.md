@@ -37,7 +37,7 @@
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure7.PNG)
 
 
-# K-FRM Plugin 설치
+## K-FRM Plugin 설치
 저장소 방식 또는 ZIP 방식으로 플러그인 설치가 가능합니다.  
 
 ### 저장소 방식 설치
