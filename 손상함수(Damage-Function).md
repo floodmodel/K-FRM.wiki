@@ -45,7 +45,7 @@
 
 * 평가절차
 
-![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure6_1.PNG)
+![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure6_4.PNG)
 
 
 
