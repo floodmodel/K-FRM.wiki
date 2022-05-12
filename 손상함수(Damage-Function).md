@@ -28,7 +28,7 @@
   - 순수익 = 조수입(총수입) - 생산비
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure5.PNG)
 * 농작물 피해액 산정식(일정 침수구역내, 특정 작물)
-![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure5_1.PNG) 
+![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure6_3.PNG) 
 
 
 ## 인명/이재민피해 손상함수
