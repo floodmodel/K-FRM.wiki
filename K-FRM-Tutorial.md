@@ -1,6 +1,6 @@
-## K-FRM 다운로드
-* QGIS plug-in : K-FRM Integrated version <br/>
-  다운로드 링크 : [**[Link]**](https://github.com/floodmodel/K-FRM/tree/main/k-frm)
+## K-FRM 설치
+1. 저장소 설치 방법으로 설치할 수 있다.  [**[Link]**](https://github.com/floodmodel/K-FRM/wiki#k-frm-plugin-%EC%84%A4%EC%B9%98)
+2. K-FRM Integrated version을 직접 다운로드 받아서 설치할 수 있다.[**[Link]**](https://github.com/floodmodel/K-FRM/tree/main/k-frm)
 
 
 ## K-FRM 매뉴얼
