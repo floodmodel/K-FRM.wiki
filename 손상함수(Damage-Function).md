@@ -1,5 +1,7 @@
 
 > _**K-FRM에서 사용되는 손상함수별 특성**_
+* 사유자산에 대한 손상함수에 대한 자세한 내용은 [**기술보고서(행안부, 2019)**](https://drive.google.com/file/d/1WJD5F5_i83dh0Tuh4USfsQqhgcN_mQP9/view)를 참조하기 바랍니다.
+
 
 
 ## 건물피해 손상함수
