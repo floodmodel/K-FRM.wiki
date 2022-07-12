@@ -25,6 +25,12 @@
     4. 마지막으로 분석된 피해정도를 반영한 피해물량을 피해액으로 환산하는 절차가 필요하다. 이때, 자산가치 평가 방법을 적용하여 침수구역에 포함된 피해대상물별 피해액을 계산한 후 합산하여 전체 홍수피해액(flood loss)을 계산하게 된다. 
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure2.PNG)
 
+## K-FRM 운용을 위한 전체 시스템 체계
+* 일반 사용자들이 정량적 홍수위험평가모형(K-FRM)을 편리하게 사용할 수 있도록 부수적으로 인벤토리 구축 지원툴(Inventory Builder)과 구축된 인벤토리 데이터를 관리하고 제공하기 위한 데이터베이스(K-CDMS)를 개발하였다.
+* 따라서 사용자들은 K-FRM에서  요구하는 최소한의 입력 자료인 침수구역도만 있으면 해당지역의 정량적 홍수위험평가를 수행할 수 있다.  
+![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure10.PNG)
+
+
 
 ## K-FRM 매개변수(Parameter)
 * K-FRM에서 피해액 계산을 위해 사용되는 [**손상함수 및 부가적인 정보**](https://github.com/floodmodel/K-CDMS/tree/main/Damage%20function)들에 대한 자료(.CSV)를 제공하고 있다.
