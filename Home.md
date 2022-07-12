@@ -14,7 +14,7 @@
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure12.PNG)
 
 * K-FRM은 중앙관리하에 운영([**K-CDMS**](https://github.com/floodmodel/K-CDMS/wiki))되는 데이터를 이용하여 국내에서 정량적 홍수위험도 평가를 가능하게 한다.
-* K-FRM에 사용되는  Inventory DB에 대한 정보 및 Data는 [**K-CDMS 사이트**](https://github.com/floodmodel/K-CDMS/wiki) 에서 제공 중 이다. 
+    - K-FRM에 사용되는  Inventory DB에 대한 정보 및 Data는 K-CDMS 사이트에서 제공 중 이다. 
 
 
 
