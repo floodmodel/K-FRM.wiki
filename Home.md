@@ -33,7 +33,7 @@
 * 따라서 사용자들은 K-FRM에서  요구하는 최소한의 입력 자료인 침수구역도만 있으면 해당지역의 정량적 홍수위험평가를 수행할 수 있다.  
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure10.PNG)
 
-### 1. Inventory Builder  
+### 1. [**Inventory Builder**](https://github.com/floodmodel/K-CDMS/wiki/Inventory-Builder)    
 * K-FRM을 활용하기 위해서는 많은 데이터가 필요하다.  
 * 대상지역 혹은 유역 내 위치한 다양한 자산정보에 대해 K-FRM에서 요구하는 형태의 자료(인벤토리 데이터)로 가공, 구축하여야 하는데, 이 과정이 일반 사용자 입장에서 많이 노력과 시간이 필요한 어려운 작업이 될 수 있다.  
 * K-FRM 운용체계에서는 개인 사용자가 직접 인벤토리 DB를 준비하는 방식이 아닌, 사전에 구축되어 서버를 통해 K-FRM과 연계하여 대상지역 내 인벤토리 DB를 전송받아 사용하는 방식을 채택하였다. 이를 위해서는 사전에 전국을 대상으로 방대한 DB 구축작업이 요구되는데, 이때 필요한 툴을 개발하였다.  
