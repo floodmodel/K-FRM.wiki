@@ -62,6 +62,7 @@
    4. 손실(Loss) 모듈  
       - 마지막으로 손실 모듈은 앞에서 셋팅된 정보들을 바탕으로 피해물량(피해규모)과 피해액을 추정하는 기능으로써 분석객체별 세부적인 보고서(report)와 지도파일을 제공하며, 요약, 통계기능을 포함한다. 향후 방법론 고도화 연구와 병행하여 간편 범람해석, 연평균피해액 계산, 편의기능 등을 추가적으로 탑재할 계획이다.  
 
+![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure14.PNG)
  
 ## K-FRM 매개변수(Parameter)
 * K-FRM에서 피해액 계산을 위해 사용되는 [**손상함수 및 부가적인 정보**](https://github.com/floodmodel/K-CDMS/tree/main/Damage%20function)들에 대한 자료(.CSV)를 제공하고 있다.
