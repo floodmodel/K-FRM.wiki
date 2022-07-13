@@ -30,7 +30,7 @@
 
 ## K-FRM 운용을 위한 시스템체계
 * 일반 사용자들이 정량적 홍수위험평가모형(K-FRM)을 편리하게 사용할 수 있도록 부수적으로 인벤토리 구축 지원툴(Inventory Builder)과 구축된 인벤토리 데이터를 관리하고 제공하기 위한 데이터베이스(K-CDMS)를 개발하였다.
-* 따라서 사용자들은 K-FRM에서  요구하는 최소한의 입력 자료인 침수구역도만 있으면 해당지역의 정량적 홍수위험평가를 수행할 수 있다.  
+* 따라서 사용자들은 **K-FRM에서  요구하는 최소한의 입력 자료인 침수구역도만 있으면 해당지역의 정량적 홍수위험평가를 수행할 수 있다**.  
 ![](https://github.com/floodmodel/K-FRM/blob/main/image/K-FRM_figure10.PNG)
 
 ### 1. [**Inventory Builder**](https://github.com/floodmodel/K-CDMS/wiki/Inventory-Builder)    
