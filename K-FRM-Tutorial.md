@@ -24,7 +24,7 @@
 
 ## K-FRM 매뉴얼
 * K-FRM은 데이터입력에서 결과 출력까지 일련의 절차를 따라 순서대로 운영되어 사용하기 편리하다.
-* [**K-FRM 매뉴얼**](https://github.com/floodmodel/K-FRM/blob/main/Reference/K-FRM%20%EB%A7%A4%EB%89%B4%EC%96%BC_20220620.pdf)에서 프로그램 Install 방법 및 K-CDMS에서 불러들인 DB 및 계산 결과 등에 대한 정보를 확인할 수 있다. 
+* [**K-FRM 매뉴얼**](https://github.com/floodmodel/K-FRM/blob/main/Reference/K-FRM%20%EB%A7%A4%EB%89%B4%EC%96%BC_20220804.pdf)에서 프로그램 Install 방법 및 K-CDMS에서 불러들인 DB 및 계산 결과 등에 대한 정보를 확인할 수 있다. 
 
 
 ## 교육용 동영상
