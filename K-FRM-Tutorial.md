@@ -51,3 +51,27 @@
 
 4. 그 후 프로그램을 재 실행한 후 문제가 해결되었는지 확인합니다.
 
+## 입력 홍수지도의 단순화
+* QGIS 메뉴에서 도형 단순화 방법
+  - 라인 또는 폴리곤 타입의 공간객체를 형성하는 버텍스 개수를 줄여 도형을 단순화합니다.
+  -  [벡터]→[도형도구]→[단순화]
+
+     ![](https://github.com/floodmodel/K-FRM/blob/main/image/simple.png)
+
+* QGIS 메뉴에서 해상도 조정으로 도형 단순화 방법
+  -  [래스터]→[변환]→[래스터화(벡터를 래스터로)]    ;   벡터를 래스터화 하는 과정에서 해상도를 크게 입력하여 래스터를 생성
+
+     ![](https://github.com/floodmodel/K-FRM/blob/main/image/vectortoraster_2.png)
+
+  -  [래스터]→[변환]→[폴리곤화(래스터를 벡터로)]  
+
+     ![](https://github.com/floodmodel/K-FRM/blob/main/image/rastertovector.png)
+
+   -  [벡터]→[지리정보처리도구]→[디졸브]     
+
+      ![](https://github.com/floodmodel/K-FRM/blob/main/image/dissolve.png)
+
+|원본 데이터(1.7MB)|해상도 조정후 단순화한 경우(56KB)|원본 벡터를 바로 디졸브한 경우(181KB)|
+|:---:|:---:|:---:|
+|![](https://github.com/floodmodel/K-FRM/blob/main/image/original.png)|![](https://github.com/floodmodel/K-FRM/blob/main/image/1_simple_result.png)|![](https://github.com/floodmodel/K-FRM/blob/main/image/2_simple_result.png)|
+
