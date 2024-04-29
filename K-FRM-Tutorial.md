@@ -71,7 +71,7 @@
 
       ![](https://github.com/floodmodel/K-FRM/blob/main/image/dissolve.png)
 
-|원본 데이터(1.7MB)|해상도 조정후 단순화한 경우(56KB)|원본 벡터를 바로 디졸브한 경우(181KB)|
+|원본 데이터(1.7MB)|해상도 조정후 디졸브한 경우(56KB)|원본 벡터를 바로 디졸브한 경우(181KB)|
 |:---:|:---:|:---:|
 |![](https://github.com/floodmodel/K-FRM/blob/main/image/original.png)|![](https://github.com/floodmodel/K-FRM/blob/main/image/1_simple_result.png)|![](https://github.com/floodmodel/K-FRM/blob/main/image/2_simple_result.png)|
 
