@@ -22,6 +22,7 @@
    <!--(ZIP은 각 폴더 안에서 가장 최신 날짜의 파일을 다운로드 받으면 됩니다.)-->
 2. QGIS 상단 메뉴에서 [플러그인]-[플러그인 관리 및 설치]-[ZIP 파일에서 설치]로 이동 후 "ZIP 파일" 경로에 다운로드 받은 플러그인 ZIP의 경로를 입력합니다.
 
-   ![](https://github.com/floodmodel/Plugin_repository_QGIS3.10/blob/main/image/download_as_zip.PNG)
+   <img width="882" height="548" alt="image" src="https://github.com/user-attachments/assets/325650f3-83e7-4115-92c9-815319d1e691" />
+
 
 3. [플러그인 설치] 버튼을 눌러 플러그인 설치를 진행합니다. 
